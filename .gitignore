@@ -102,3 +102,9 @@ compound.config.json
 *.error.log
 _scratch/
 /odysseus/
+
+# --- adicionado por preparar_github.ps1 ---
+# Segredos e config local
+# Dados pessoais / runtime
+*.bak
+# Node (se houver)
